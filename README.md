@@ -50,7 +50,7 @@ This repository contains the following scripts:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/VASP-Tools.git
+   git clone https://github.com/NabKh/VASP-Tools.git
    cd VASP-Tools
 
 
